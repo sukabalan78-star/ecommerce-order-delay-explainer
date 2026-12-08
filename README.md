@@ -5,6 +5,10 @@ Streamlit app: pandas finds delayed orders; Groq LLM drafts safe, apologetic cus
 ## Problem and dataset
 Support teams manually write delay updates. Synthetic `data/orders.csv` (150 rows, no personal data) is created by `generate_data.py`.
 
+Uploading order-delay-explainer-google-chrome-2026-12-08-15-34-40_cTRHKKzH.mp4…
+
+
+
 ## AI workflow and prompts
 1. pandas computes delay_days, status, delay rate per courier/city (the LLM never computes numbers).
 2. `prompts/classify.txt` - classify unique delay notes into fixed buckets (JSON).
