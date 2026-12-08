@@ -1,0 +1,8 @@
+Classify each internal delay note into exactly one of these buckets:
+{buckets}
+
+Notes (JSON list):
+{notes}
+
+Return ONLY valid JSON in this exact shape:
+{"classifications": [{"note": "<note copied exactly>", "bucket": "<one bucket from the list>"}]}

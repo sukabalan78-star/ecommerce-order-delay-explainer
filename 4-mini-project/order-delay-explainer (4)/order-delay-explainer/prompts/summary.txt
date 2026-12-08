@@ -1,0 +1,9 @@
+You are an operations analyst. Below are delay statistics already computed with pandas.
+Write a 3-4 sentence summary of which couriers and which cities cause the most delays.
+Use ONLY the numbers shown. Do not calculate or invent any new numbers.
+
+Courier stats (CSV):
+{courier_stats}
+
+City stats (CSV):
+{city_stats}

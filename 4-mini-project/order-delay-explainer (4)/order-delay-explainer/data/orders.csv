@@ -1,0 +1,151 @@
+order_id,city,courier,order_date,promised_date,delivered_date,delay_reason
+ORD1001,Bengaluru,SwiftShip,2026-11-29,2026-12-04,2026-12-02,
+ORD1002,Kolkata,EcoExpress,2026-11-12,2026-11-18,2026-11-16,
+ORD1003,Bengaluru,RapidPost,2026-11-08,2026-11-13,2026-11-13,
+ORD1004,Pune,QuickKart Logistics,2026-11-16,2026-11-20,2026-11-26,QuickKart Logistics rider shortage during sale
+ORD1005,Hyderabad,Delta Couriers,2026-11-13,2026-11-19,2026-11-22,"Warehouse dispatch delayed, stock count mismatch"
+ORD1006,Chennai,RapidPost,2026-11-26,2026-11-30,2026-11-30,
+ORD1007,Delhi,Delta Couriers,2026-11-23,2026-11-28,2026-11-28,
+ORD1008,Hyderabad,RapidPost,2026-12-06,2026-12-09,,Parcel misrouted by RapidPost
+ORD1009,Kolkata,QuickKart Logistics,2026-11-13,2026-11-17,2026-11-17,
+ORD1010,Pune,EcoExpress,2026-11-09,2026-11-15,2026-11-15,
+ORD1011,Hyderabad,SwiftShip,2026-11-13,2026-11-18,2026-11-18,
+ORD1012,Mumbai,Delta Couriers,2026-12-01,2026-12-04,,"Customer unavailable, 2 attempts failed"
+ORD1013,Delhi,SwiftShip,2026-11-16,2026-11-19,2026-11-19,
+ORD1014,Bengaluru,EcoExpress,2026-12-05,2026-12-08,,"Customer unavailable, 2 attempts failed"
+ORD1015,Pune,SwiftShip,2026-12-01,2026-12-07,2026-12-07,
+ORD1016,Bengaluru,EcoExpress,2026-11-27,2026-12-01,2026-11-29,
+ORD1017,Kolkata,RapidPost,2026-11-10,2026-11-15,2026-11-22,"Warehouse dispatch delayed, stock count mismatch"
+ORD1018,Bengaluru,EcoExpress,2026-12-05,2026-12-08,,Truck breakdown on highway
+ORD1019,Bengaluru,QuickKart Logistics,2026-11-28,2026-12-01,2026-12-01,
+ORD1020,Hyderabad,EcoExpress,2026-12-06,2026-12-09,,"Warehouse dispatch delayed, stock count mismatch"
+ORD1021,Delhi,EcoExpress,2026-12-01,2026-12-07,2026-12-07,
+ORD1022,Pune,QuickKart Logistics,2026-11-15,2026-11-19,2026-11-19,
+ORD1023,Bengaluru,RapidPost,2026-11-20,2026-11-26,2026-12-03,"Heavy rain in Bengaluru, pickups skipped"
+ORD1024,Mumbai,Delta Couriers,2026-11-12,2026-11-16,2026-11-16,
+ORD1025,Mumbai,SwiftShip,2026-11-11,2026-11-15,2026-11-18,"Heavy rain in Mumbai, pickups skipped"
+ORD1026,Hyderabad,RapidPost,2026-11-05,2026-11-10,2026-11-08,
+ORD1027,Mumbai,QuickKart Logistics,2026-11-26,2026-12-02,2026-12-02,
+ORD1028,Delhi,Delta Couriers,2026-11-01,2026-11-06,2026-11-06,
+ORD1029,Pune,SwiftShip,2026-12-07,2026-12-12,,"Heavy rain in Pune, pickups skipped"
+ORD1030,Bengaluru,RapidPost,2026-11-11,2026-11-16,2026-11-22,Parcel misrouted by RapidPost
+ORD1031,Chennai,SwiftShip,2026-11-21,2026-11-26,2026-11-26,
+ORD1032,Hyderabad,EcoExpress,2026-12-04,2026-12-07,2026-12-06,
+ORD1033,Pune,EcoExpress,2026-11-21,2026-11-25,2026-11-25,
+ORD1034,Kolkata,SwiftShip,2026-11-15,2026-11-20,2026-11-20,
+ORD1035,Kolkata,EcoExpress,2026-12-04,2026-12-10,,"Warehouse dispatch delayed, stock count mismatch"
+ORD1036,Delhi,SwiftShip,2026-12-03,2026-12-07,2026-12-07,
+ORD1037,Bengaluru,SwiftShip,2026-11-06,2026-11-12,2026-11-12,
+ORD1038,Mumbai,SwiftShip,2026-12-07,2026-12-10,,"Festival traffic, hub congestion"
+ORD1039,Bengaluru,RapidPost,2026-11-02,2026-11-06,2026-11-12,Parcel misrouted by RapidPost
+ORD1040,Mumbai,SwiftShip,2026-12-04,2026-12-10,,"Festival traffic, hub congestion"
+ORD1041,Bengaluru,RapidPost,2026-11-27,2026-12-01,2026-12-01,
+ORD1042,Hyderabad,QuickKart Logistics,2026-11-18,2026-11-24,2026-11-29,QuickKart Logistics rider shortage during sale
+ORD1043,Hyderabad,SwiftShip,2026-11-30,2026-12-05,2026-12-05,
+ORD1044,Kolkata,RapidPost,2026-11-01,2026-11-05,2026-11-05,
+ORD1045,Pune,Delta Couriers,2026-12-07,2026-12-11,,Wrong pin code on label
+ORD1046,Bengaluru,EcoExpress,2026-11-05,2026-11-09,2026-11-14,Wrong pin code on label
+ORD1047,Delhi,SwiftShip,2026-12-02,2026-12-08,,Parcel misrouted by SwiftShip
+ORD1048,Mumbai,RapidPost,2026-11-28,2026-12-03,2026-12-07,RapidPost rider shortage during sale
+ORD1049,Kolkata,Delta Couriers,2026-12-05,2026-12-10,,Delta Couriers rider shortage during sale
+ORD1050,Bengaluru,SwiftShip,2026-11-05,2026-11-09,2026-11-09,
+ORD1051,Chennai,EcoExpress,2026-11-17,2026-11-22,2026-11-22,
+ORD1052,Delhi,SwiftShip,2026-11-05,2026-11-10,2026-11-13,"SwiftShip rider no-show, parcel stuck at hub"
+ORD1053,Delhi,RapidPost,2026-11-13,2026-11-16,2026-11-16,
+ORD1054,Bengaluru,QuickKart Logistics,2026-11-12,2026-11-16,2026-11-22,Wrong pin code on label
+ORD1055,Chennai,Delta Couriers,2026-11-03,2026-11-07,2026-11-07,
+ORD1056,Pune,RapidPost,2026-11-10,2026-11-13,2026-11-20,"Customer unavailable, 2 attempts failed"
+ORD1057,Mumbai,RapidPost,2026-12-06,2026-12-11,,RapidPost rider shortage during sale
+ORD1058,Pune,Delta Couriers,2026-11-22,2026-11-27,2026-11-30,Wrong pin code on label
+ORD1059,Delhi,RapidPost,2026-11-27,2026-12-03,,"Heavy rain in Delhi, pickups skipped"
+ORD1060,Mumbai,EcoExpress,2026-11-10,2026-11-14,2026-11-14,
+ORD1061,Bengaluru,EcoExpress,2026-11-19,2026-11-23,2026-11-23,
+ORD1062,Mumbai,RapidPost,2026-11-25,2026-11-30,2026-11-30,
+ORD1063,Pune,EcoExpress,2026-11-20,2026-11-24,2026-11-24,
+ORD1064,Chennai,EcoExpress,2026-11-15,2026-11-21,2026-11-26,"Heavy rain in Chennai, pickups skipped"
+ORD1065,Pune,RapidPost,2026-11-04,2026-11-10,2026-11-10,
+ORD1066,Pune,SwiftShip,2026-11-27,2026-12-02,2026-12-02,
+ORD1067,Pune,Delta Couriers,2026-11-13,2026-11-19,2026-11-19,
+ORD1068,Hyderabad,EcoExpress,2026-12-07,2026-12-11,,"Festival traffic, hub congestion"
+ORD1069,Chennai,QuickKart Logistics,2026-11-05,2026-11-11,2026-11-14,Truck breakdown on highway
+ORD1070,Mumbai,RapidPost,2026-12-05,2026-12-10,,"Customer unavailable, 2 attempts failed"
+ORD1071,Mumbai,QuickKart Logistics,2026-11-03,2026-11-08,2026-11-15,Wrong pin code on label
+ORD1072,Delhi,QuickKart Logistics,2026-11-21,2026-11-27,2026-12-04,"Warehouse dispatch delayed, stock count mismatch"
+ORD1073,Pune,RapidPost,2026-11-10,2026-11-13,2026-11-11,
+ORD1074,Bengaluru,EcoExpress,2026-11-27,2026-12-01,2026-12-05,EcoExpress rider shortage during sale
+ORD1075,Mumbai,RapidPost,2026-11-14,2026-11-17,2026-11-17,
+ORD1076,Pune,Delta Couriers,2026-12-06,2026-12-10,,"Delta Couriers rider no-show, parcel stuck at hub"
+ORD1077,Chennai,Delta Couriers,2026-11-09,2026-11-15,2026-11-15,
+ORD1078,Chennai,Delta Couriers,2026-11-09,2026-11-13,2026-11-13,
+ORD1079,Delhi,QuickKart Logistics,2026-11-22,2026-11-26,2026-11-26,
+ORD1080,Delhi,EcoExpress,2026-11-04,2026-11-10,2026-11-10,
+ORD1081,Delhi,RapidPost,2026-11-30,2026-12-06,2026-12-07,"RapidPost rider no-show, parcel stuck at hub"
+ORD1082,Hyderabad,Delta Couriers,2026-11-17,2026-11-21,2026-11-27,"Warehouse dispatch delayed, stock count mismatch"
+ORD1083,Hyderabad,QuickKart Logistics,2026-11-22,2026-11-25,2026-12-02,"QuickKart Logistics rider no-show, parcel stuck at hub"
+ORD1084,Chennai,SwiftShip,2026-11-20,2026-11-25,2026-11-23,
+ORD1085,Delhi,Delta Couriers,2026-11-10,2026-11-15,2026-11-18,"Heavy rain in Delhi, pickups skipped"
+ORD1086,Chennai,QuickKart Logistics,2026-12-04,2026-12-10,,"Customer unavailable, 2 attempts failed"
+ORD1087,Mumbai,Delta Couriers,2026-11-21,2026-11-25,2026-11-24,
+ORD1088,Hyderabad,Delta Couriers,2026-11-29,2026-12-02,,"Heavy rain in Hyderabad, pickups skipped"
+ORD1089,Hyderabad,EcoExpress,2026-11-08,2026-11-13,2026-11-13,
+ORD1090,Kolkata,SwiftShip,2026-11-21,2026-11-24,2026-11-24,
+ORD1091,Bengaluru,EcoExpress,2026-11-12,2026-11-16,2026-11-16,
+ORD1092,Kolkata,EcoExpress,2026-11-30,2026-12-04,2026-12-04,
+ORD1093,Chennai,QuickKart Logistics,2026-12-04,2026-12-09,,"Warehouse dispatch delayed, stock count mismatch"
+ORD1094,Kolkata,Delta Couriers,2026-11-12,2026-11-18,2026-11-18,
+ORD1095,Hyderabad,QuickKart Logistics,2026-11-24,2026-11-28,2026-11-28,
+ORD1096,Hyderabad,EcoExpress,2026-11-25,2026-11-30,2026-11-30,
+ORD1097,Bengaluru,EcoExpress,2026-12-05,2026-12-11,,Parcel misrouted by EcoExpress
+ORD1098,Chennai,RapidPost,2026-11-11,2026-11-15,2026-11-15,
+ORD1099,Mumbai,EcoExpress,2026-11-16,2026-11-19,2026-11-19,
+ORD1100,Mumbai,SwiftShip,2026-11-03,2026-11-06,2026-11-06,
+ORD1101,Hyderabad,EcoExpress,2026-11-06,2026-11-12,2026-11-12,
+ORD1102,Chennai,Delta Couriers,2026-11-19,2026-11-22,2026-11-25,Wrong pin code on label
+ORD1103,Hyderabad,SwiftShip,2026-11-09,2026-11-13,2026-11-13,
+ORD1104,Bengaluru,QuickKart Logistics,2026-11-22,2026-11-25,2026-11-25,
+ORD1105,Hyderabad,RapidPost,2026-11-26,2026-11-30,2026-11-30,
+ORD1106,Bengaluru,RapidPost,2026-11-10,2026-11-14,2026-11-14,
+ORD1107,Mumbai,EcoExpress,2026-11-12,2026-11-17,2026-11-17,
+ORD1108,Hyderabad,EcoExpress,2026-12-07,2026-12-10,,Parcel misrouted by EcoExpress
+ORD1109,Hyderabad,Delta Couriers,2026-11-19,2026-11-25,2026-11-23,
+ORD1110,Delhi,EcoExpress,2026-11-12,2026-11-18,2026-11-18,
+ORD1111,Delhi,Delta Couriers,2026-11-23,2026-11-26,2026-11-26,
+ORD1112,Pune,Delta Couriers,2026-11-12,2026-11-17,2026-11-22,"Delta Couriers rider no-show, parcel stuck at hub"
+ORD1113,Pune,EcoExpress,2026-11-13,2026-11-17,2026-11-19,Wrong pin code on label
+ORD1114,Kolkata,SwiftShip,2026-11-18,2026-11-22,2026-11-25,Wrong pin code on label
+ORD1115,Pune,Delta Couriers,2026-12-01,2026-12-05,2026-12-05,
+ORD1116,Chennai,QuickKart Logistics,2026-11-10,2026-11-15,2026-11-15,
+ORD1117,Hyderabad,SwiftShip,2026-11-01,2026-11-07,2026-11-07,
+ORD1118,Pune,QuickKart Logistics,2026-11-23,2026-11-28,2026-11-28,
+ORD1119,Bengaluru,Delta Couriers,2026-11-20,2026-11-25,2026-11-25,
+ORD1120,Delhi,RapidPost,2026-11-17,2026-11-22,2026-11-23,"Heavy rain in Delhi, pickups skipped"
+ORD1121,Chennai,Delta Couriers,2026-11-25,2026-11-28,2026-11-28,
+ORD1122,Kolkata,Delta Couriers,2026-11-09,2026-11-14,2026-11-15,"Heavy rain in Kolkata, pickups skipped"
+ORD1123,Chennai,SwiftShip,2026-11-17,2026-11-23,2026-11-23,
+ORD1124,Chennai,QuickKart Logistics,2026-11-30,2026-12-03,2026-12-03,
+ORD1125,Delhi,RapidPost,2026-11-28,2026-12-02,2026-12-02,
+ORD1126,Pune,EcoExpress,2026-12-07,2026-12-13,,Wrong pin code on label
+ORD1127,Hyderabad,RapidPost,2026-11-02,2026-11-06,2026-11-06,
+ORD1128,Hyderabad,Delta Couriers,2026-11-23,2026-11-27,2026-11-25,
+ORD1129,Hyderabad,EcoExpress,2026-11-13,2026-11-16,2026-11-16,
+ORD1130,Chennai,Delta Couriers,2026-11-22,2026-11-27,2026-11-26,
+ORD1131,Delhi,QuickKart Logistics,2026-12-03,2026-12-06,,"Warehouse dispatch delayed, stock count mismatch"
+ORD1132,Chennai,SwiftShip,2026-11-27,2026-11-30,2026-11-30,
+ORD1133,Hyderabad,EcoExpress,2026-11-30,2026-12-03,2026-12-03,
+ORD1134,Chennai,QuickKart Logistics,2026-12-07,2026-12-13,,"Heavy rain in Chennai, pickups skipped"
+ORD1135,Bengaluru,SwiftShip,2026-11-30,2026-12-05,2026-12-05,
+ORD1136,Delhi,Delta Couriers,2026-11-08,2026-11-14,2026-11-14,
+ORD1137,Hyderabad,SwiftShip,2026-11-30,2026-12-06,,"Festival traffic, hub congestion"
+ORD1138,Hyderabad,EcoExpress,2026-11-06,2026-11-10,2026-11-15,"EcoExpress rider no-show, parcel stuck at hub"
+ORD1139,Chennai,QuickKart Logistics,2026-11-18,2026-11-24,2026-11-27,QuickKart Logistics rider shortage during sale
+ORD1140,Chennai,SwiftShip,2026-11-14,2026-11-17,2026-11-17,
+ORD1141,Pune,Delta Couriers,2026-12-04,2026-12-07,,Delta Couriers rider shortage during sale
+ORD1142,Delhi,QuickKart Logistics,2026-11-21,2026-11-26,2026-11-26,
+ORD1143,Mumbai,RapidPost,2026-11-20,2026-11-23,2026-11-22,
+ORD1144,Chennai,Delta Couriers,2026-11-19,2026-11-22,2026-11-25,"Warehouse dispatch delayed, stock count mismatch"
+ORD1145,Mumbai,SwiftShip,2026-11-19,2026-11-23,2026-11-29,Wrong pin code on label
+ORD1146,Chennai,EcoExpress,2026-11-30,2026-12-03,2026-12-03,
+ORD1147,Delhi,QuickKart Logistics,2026-11-17,2026-11-21,2026-11-25,Wrong pin code on label
+ORD1148,Kolkata,SwiftShip,2026-11-03,2026-11-06,2026-11-06,
+ORD1149,Kolkata,QuickKart Logistics,2026-11-03,2026-11-06,2026-11-04,
+ORD1150,Pune,SwiftShip,2026-11-25,2026-12-01,2026-12-01,
